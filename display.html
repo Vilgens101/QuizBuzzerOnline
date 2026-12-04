@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self' blob:; connect-src 'self' wss: ws:; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <link rel="preconnect" href="https://broker.hivemq.com:8884" crossorigin>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Studio Display</title>
+  <link rel="stylesheet" href="css/style.css?v=1.1.0_2026-11-05">
+  <link rel="stylesheet" href="css/scores.css?v=1.1.0_2026-11-05">
+</head>
+<body>
+<div class="display">
+  <section class="stage" id="stage">
+    <div class="result" id="result"></div>
+    <div class="phase" id="phase">Connecting…</div>
+    <div class="winner" id="winner"></div>
+  </section>
+  <aside class="side">
+    <div class="join" id="join">
+      <button class="small join-close" id="btnHideQr" aria-label="Hide join code" title="Hide join code">✕</button>
+      <div class="muted">Join at</div>
+      <div class="qr" id="qr"></div>
+      <div class="room code" id="room"></div>
+      <div class="muted join-addr" id="joinAddr"></div>
+    </div>
+    <ul class="board" id="board"></ul>
+    <div class="row">
+      <span class="status" id="status">Connecting…</span>
+      <span class="muted small-text" id="soundCount"></span>
+      <button class="small hidden" id="btnShowQr">Show join code</button>
+    </div>
+  </aside>
+</div>
+<div class="sound-gate" id="soundGate">
+  <button class="primary big-start" id="btnSound">Start display<span class="kbd">enables sound and full screen</span></button>
+</div>
+<script src="js/vendor/mqtt.min.js?v=mqtt-5.16.1"></script>
+<script src="js/vendor/qrcode.min.js?v=qrcode-2.0.4"></script>
+<script src="js/common.js?v=1.1.0_2026-11-05"></script>
+<script src="js/version.js?v=1.1.0_2026-11-05"></script>
+<script src="js/display.js?v=1.1.0_2026-11-05"></script>
+<script src="js/scores-display.js?v=1.1.0_2026-11-05"></script>
+</body>
+</html>
